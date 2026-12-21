@@ -439,3 +439,6 @@ FodyWeavers.xsd
 
 # Cursor IDE files
 .cursor/
+
+# Local link to shared editor rules; build.fhir.org rejects links that point outside the repository
+.cursor/rules
